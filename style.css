@@ -33,12 +33,18 @@ input:focus-visible {
     width: 100%;
     min-height: 100vh;
 
-    background:
+    background-color: #1c211b;
+
+    background-image:
         linear-gradient(
             rgba(0, 0, 0, 0.45),
             rgba(0, 0, 0, 0.45)
         ),
-        url("1.jpg") center / cover no-repeat;
+        url("./1.jpg");
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 
 /* NAVIGATION */
@@ -65,10 +71,10 @@ input:focus-visible {
     color: #d4af37;
 }
 
-.menu ul {
+.menu {
     display: flex;
-    align-items: center;
     flex-wrap: wrap;
+    align-items: center;
     gap: 22px;
     list-style: none;
 }
@@ -84,7 +90,7 @@ input:focus-visible {
     color: #d4af37;
 }
 
-/* SEARCH BAR */
+/* SEARCH */
 
 .search {
     display: flex;
@@ -111,7 +117,7 @@ input:focus-visible {
     color: #fff8e7;
 }
 
-.btn {
+.search button {
     height: 42px;
     padding: 0 15px;
 
@@ -126,11 +132,11 @@ input:focus-visible {
     cursor: pointer;
 }
 
-.btn:hover {
+.search button:hover {
     background: #f4a261;
 }
 
-/* HERO */
+/* HERO SECTION */
 
 .hero {
     min-height: 75vh;
@@ -160,8 +166,8 @@ input:focus-visible {
 .hero h1 {
     font-family: "Playfair Display", Georgia, serif;
     font-size: clamp(38px, 6vw, 80px);
-    max-width: 900px;
     line-height: 1.15;
+    max-width: 900px;
 }
 
 .hero-text {
@@ -171,8 +177,6 @@ input:focus-visible {
     margin: 20px 0;
 }
 
-/* BUTTONS */
-
 .hero-buttons {
     display: flex;
     justify-content: center;
@@ -181,6 +185,8 @@ input:focus-visible {
     margin-top: 15px;
 }
 
+/* BUTTONS */
+
 .primary-btn,
 .secondary-btn,
 .enquiry-btn {
@@ -188,10 +194,7 @@ input:focus-visible {
     padding: 13px 25px;
     border-radius: 6px;
     font-weight: 500;
-
-    transition:
-        background 0.3s ease,
-        color 0.3s ease;
+    transition: background 0.3s ease, color 0.3s ease;
 }
 
 .primary-btn {
@@ -218,12 +221,6 @@ input:focus-visible {
     text-align: center;
 }
 
-.products .section-label,
-.about .section-label,
-.services .section-label {
-    color: #58683d;
-}
-
 .products h2,
 .about h2,
 .services h2,
@@ -233,16 +230,16 @@ input:focus-visible {
     margin-bottom: 15px;
 }
 
+.products .section-label,
+.about .section-label,
+.services .section-label {
+    color: #58683d;
+}
+
 .brand-text {
     font-size: 22px;
     color: #174c32;
     font-weight: 500;
-}
-
-.brand-description {
-    margin-top: 5px;
-    color: #555;
-    font-size: 15px;
 }
 
 .collection-title {
@@ -271,17 +268,13 @@ input:focus-visible {
     align-items: center;
 
     overflow: hidden;
-
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
 
-    transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease;
+    transition: transform 0.3s ease;
 }
 
 .product-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+    transform: translateY(-5px);
 }
 
 /* PRODUCT IMAGES */
@@ -297,6 +290,8 @@ input:focus-visible {
     border-radius: 10px;
     margin-bottom: 15px;
 }
+
+/* PRODUCT NAME */
 
 .product-card h3 {
     font-family: "Playfair Display", Georgia, serif;
@@ -334,9 +329,8 @@ input:focus-visible {
 }
 
 #searchResult {
-    margin-top: 15px;
-    font-weight: 500;
     color: #174c32;
+    font-weight: 500;
 }
 
 /* ABOUT */
@@ -401,10 +395,6 @@ input:focus-visible {
     color: #d4af37;
 }
 
-.contact .primary-btn {
-    margin-top: 25px;
-}
-
 .contact .email-address {
     margin-top: 20px !important;
     overflow-wrap: anywhere;
@@ -414,13 +404,19 @@ input:focus-visible {
     color: #d4af37;
 }
 
+.contact .primary-btn {
+    margin-top: 25px;
+}
+
 /* FOOTER */
 
 footer {
     background: #121710;
     color: #fff8e7;
+
     text-align: center;
     padding: 25px 15px;
+
     border-top: 1px solid #718355;
 }
 
@@ -435,11 +431,6 @@ footer p {
     margin-top: 5px;
 }
 
-footer a {
-    color: #d4af37;
-    overflow-wrap: anywhere;
-}
-
 /* TABLET */
 
 @media (max-width: 1000px) {
@@ -448,7 +439,7 @@ footer a {
         justify-content: center;
     }
 
-    .menu ul {
+    .menu {
         justify-content: center;
     }
 
@@ -480,7 +471,7 @@ footer a {
         text-align: center;
     }
 
-    .menu ul {
+    .menu {
         gap: 12px;
         justify-content: center;
     }
@@ -528,7 +519,6 @@ footer a {
 /* REDUCED MOTION */
 
 @media (prefers-reduced-motion: reduce) {
-
     html {
         scroll-behavior: auto;
     }
